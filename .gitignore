@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+hasil*.txt
+hasil*.json
+tree.dot
+tree.png
+*.ps
